@@ -1,7 +1,7 @@
 
 
 
-# Touchstones
+# Touchstone Games
 
 ## WingCommander Privateer
 ## Space Pirates and Zombies (SPAZ)
@@ -13,7 +13,12 @@ In StarSector the player is the captain of a fleet of ships. It's an exploration
 
 ## Starcom: Unknown Space
 
-In Starcom the player is the captain of a single ship. A big element is the modular ship designer and obtaining components to enable research to construct better modules (e.g. engines come in 3 tiers). The narrative is about being accidentally sent to another sector of space where there is a conflict with an ancient race going on. Again its an exploration, trade, & combat game although the trade is much more perfunctory and about acquiring the materials for ship building.
+In Starcom the player is the captain of a single ship. A big element is the modular ship designer and obtaining components to enable research to construct better modules (e.g. engines come in 3 tiers). The narrative is about being accidentally sent to another sector of space where there is a conflict with an ancient race going on. Again it’s an exploration, trade, & combat game although the trade is much more perfunctory and about acquiring the materials for ship building since there isn’t anything else to sink your wealth into. The narrative is a more central element here than StarSector.
 
 ## Out of the Park 4 (OOTP)
+
 ## Star Traders: Frontiers
+
+# Touchstone TV
+
+Firefly. Some of the world building here in the mixture of “old west” and Chiba-style gritty hi-tech/low-life.
