@@ -21,4 +21,10 @@ In Starcom the player is the captain of a single ship. A big element is the modu
 
 # Touchstone TV
 
-Firefly. Some of the world building here in the mixture of “old west” and Chiba-style gritty hi-tech/low-life.
+## Firefly
+
+Some of the world building here in the mixture of “old west” and Chiba-style gritty hi-tech/low-life. There is a kind of dramatic on-the-edgeness about it.
+
+# Touchstone Novels
+
+
