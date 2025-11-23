@@ -3,11 +3,17 @@
 
 # Touchstones
 
-* WingCommander Privateer
-* Space Pirates and Zombies (SPAZ)
-* Elite
+## WingCommander Privateer
+## Space Pirates and Zombies (SPAZ)
+## Elite
 
-* StarSector
-* Starcom: Unknown Space
-* Out of the Park 4 (OOTP)
-* Star Traders: Frontiers
+## StarSector
+
+In StarSector the player is the captain of a fleet of ships. It's an exploration, trading, combat & outpost building game with some narrative elements. The player gains experience and levels up to get skill points that can be spent on skill upgrades. They also gain story points which can be used to "fix" problems (e.g. avoiding an unwinnable combat) and enhance skills. Ships are modular with a range of upgrades that can be obtained either directly or through blue prints. Colony building is a big part of the late game but I've only reached it once. The narrative arc is about the sector being cut off from the Domain, the uber society and about the conflict between humans and AI. 
+
+## Starcom: Unknown Space
+
+In Starcom the player is the captain of a single ship. A big element is the modular ship designer and obtaining components to enable research to construct better modules (e.g. engines come in 3 tiers). The narrative is about being accidentally sent to another sector of space where there is a conflict with an ancient race going on. Again its an exploration, trade, & combat game although the trade is much more perfunctory and about acquiring the materials for ship building.
+
+## Out of the Park 4 (OOTP)
+## Star Traders: Frontiers
