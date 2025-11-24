@@ -1,8 +1,10 @@
 # Principles
 
-* The game is set in a sci-fi far future.
+* The game is set in a sci-fi future.
 * There is a player character who is embedded in the world.
-* The player flies a ship. The ship becomes a kind of NPC.
+* The player can develop.
+* The player commands/flies a ship. The ship becomes a kind of NPC.
+* The ship may have crew. Crew may be NPCs.
 
 # Questions (World Building)
 
