@@ -11,12 +11,17 @@
 * Do we posit FTL travel or not?
 * Is our space a human space? Or are there aliens?
 
+# Questions (Narrative)
+
+* What is the driving event?
+
 # Questions (Mechanics)
 
+* Is this a ship construction game?
 * Is this a trading game?
 * Is this an exploration game?
 * Is this a combat game?
-* Is this an outpost/construction game?
+* Is this an outpost/station/construction game?
 * Is this a research-driven game?
 
 
