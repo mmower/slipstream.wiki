@@ -1,4 +1,23 @@
+# Principles
 
+* The game is set in a sci-fi far future.
+* There is a player character who is embedded in the world.
+* The player flies a ship. The ship becomes a kind of NPC.
+
+# Questions (World Building)
+
+* How far in the future is this set?
+* Are we based around Sol/Earth or further afield
+* Do we posit FTL travel or not?
+* Is our space a human space? Or are there aliens?
+
+# Questions (Mechanics)
+
+* Is this a trading game?
+* Is this an exploration game?
+* Is this a combat game?
+* Is this an outpost/construction game?
+* Is this a research-driven game?
 
 
 # Touchstone Games
