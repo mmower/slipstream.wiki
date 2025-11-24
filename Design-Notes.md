@@ -51,4 +51,5 @@ Some of the world building here in the mixture of “old west” and Chiba-style
 
 # Touchstone Novels
 
-
+The Expanse Series
+In the first 5 books James Holden & his crew pilot their "stolen" Martian destroyer, the Rocinante, around the solar system trading and dealing with piracy along with an extra-terrestrial threat narrative.
