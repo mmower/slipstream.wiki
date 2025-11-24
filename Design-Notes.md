@@ -43,7 +43,11 @@ In Starcom the player is the captain of a single ship. A big element is the modu
 
 ## Out of the Park 4 (OOTP)
 
+OOOTP around version 3/4 when I mainly played it was a largely statistical baseball simulator. A key aspect was that it simulated the Major Leagues and Minor Leagues so you got the full farm-system experience and could watch prospects arrive, develop, and make it to the majors. This allowed you to get attached to certain prospects and invested in their careers. Actually playing the baseball games was less important in those versions (and the sim of the game was far more rudimentary than in later versions) and you might simulate days, weeks, or even months and just look at the results rather than playing each game individually.
+
 ## Star Traders: Frontiers
+
+A game where you play a captain with an identified crew. A combat/exploration/trading game with a strong narrative around feuding factions. Includes space and crew combat.
 
 # Touchstone TV
 
