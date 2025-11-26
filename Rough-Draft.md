@@ -20,7 +20,7 @@ The game's initial scope will be purposefully small and limited. Minimum feature
 * [EVE Online](https://en.wikipedia.org/wiki/Eve_Online)
 
 ## Campaign
-You are a Terran (human) in the Sol System (Earth) with a small ship, modest equipment and a handful of credits. There is one alien species we have met and formed an alliance with. Relations are peaceful, though formal.
+You are a Terran (human) in the Sol System (Earth) with a small ship, modest equipment and a handful of credits _(and chip on your shoulder)_.
 
 ## Gameplay
 You pilot a ship in a choice-based manner. Available actions may include: attack, scan, mine, navigate, buy/sell, communicate, upgrade, recruit/dismiss, research, build, salvage, disable, evade, eject, dock/depart, etc. Story specific actions may also present themselves in related activities or dialog choices.
